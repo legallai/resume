@@ -1,15 +1,17 @@
 {
-    "role": "Développeur web front end",
+    "role": "Ingénieur Front End Senior",
     "title_experiences": "Expériences",
     "experiences": [
         {
             "name": "Qonto",
             "role": "Ingénieur Front End Senior",
             "location": "Remote - France",
-            "start": "Jan 20",
+            "start": "Jan 21",
             "description": [
-                "Membre de l'équipe onboarding, responsable de maintenir le (complexe) formulaire de creation de compte de Qonto",
-                "Participation a une multitude de sujets tels que l'amelioration de l'accessibilité et de la performance de l'app web"
+                "Membre de l'équipe onboarding, responsable de la maintenance du complexe formulaire de création de compte de Qonto. A joué un rôle clé dans divers sujets de conformité, comme la facilitation de la création d'entreprises pour le marché allemand et la validation KYC (Know Your Customer)",
+                "Contribution à l'amélioration de l'accessibilité et des performances de l'application web",
+                "Migration de plusieurs projets vers un nouveau processus de déploiement, en collaboration avec l'équipe SRE",
+                "Participation a la redaction d'une RFC sur le fetching des données et le store local en vue de la migration vers React"
             ]
         },
         {
@@ -17,10 +19,11 @@
             "role": "Ingénieur Front End",
             "location": "Berlin - Allemagne",
             "start": "Dec 19",
+            "stop": "Dec 20",
             "description": [
-                "Responsable de maintenir le tableau de bord partenaire, l'outil de statistiques de Visual Meta, dont le but est de proposer des statistiques et des rapports aux clients entreprises de shopalike.fr",
-                "Chargé d'intégrer des maquettes UI/UX de manière à améliorer la facilité d'utilisation et l'efficacité du tableau de bord partenaire",
-                "Maintenance et monitoring des taches jenkins pour l'équipe"
+                "Chargé de la maintenance du tableau de bord partenaire, l'outil de reporting B2B de Visual Meta, dont le but est de proposer des statistiques et des rapports aux clients entreprises de shopalike.fr",
+                "Responsable de l'intégration des maquettes UI/UX visant à améliorer la convivialité et l'efficacité du tableau de bord partenaire",
+                "Maintenance et supervision des tâches Jenkins pour l'équipe"
             ]
         },
         {
@@ -30,10 +33,10 @@
             "start": "Jan 18",
             "stop": "Nov 19",
             "description": [
-                "Améliorations sur le front et le back end du Comscope, un système transformant automatiquement des enregistrements audio et vidéo d'entretiens en face à face en variables quantitatives",
-                "Chargé d'intégration de designs UI/UX pour la modernisation du Comscope, ex. dashboard des enregistrements",
+                "Travail sur le front-end et le back-end du Comscope, un système transformant automatiquement des enregistrements audio et vidéo d'entretiens en face à face en variables quantitatives",
+                "Responsable de l'intégration des designs UI/UX pour moderniser Comscope, notamment le tableau de bord des enregistrements",
                 "Consolidation de l'intégration continue",
-                "Amélioration de la détection sémantique du Comscope"
+                "Amélioration des capacités de détection sémantique du Comscope"
             ]
         },
         {
@@ -43,9 +46,9 @@
             "start": "Jun 16",
             "stop": "Jan 18",
             "description": [
-                "Amélioration et maintien de la suite logicielle d'Apitic qui est composée d'une caisse enregistreuse en ligne et de solutions de management pour les commerçants",
+                "Amélioration et maintenance de la suite logicielle d'Apitic, comprenant une caisse enregistreuse en ligne et des solutions de gestion pour les commerçants",
                 "Design et implémentation de nouvelles fonctionnalités dans le back end et le front end incluant des interfaces utilisateur et des APIs",
-                "Allègement de la dette technique: réécriture et rafraîchissement de modules afin de faciliter les développements futurs"
+                "Réduction de la dette technique: réécriture et mise à jour de modules pour faciliter les développements futurs"
             ]
         }
     ],
@@ -109,12 +112,28 @@
             "title": "Libraries",
             "skills": [
                 {
+                    "level": 5,
+                    "title": "QUnit"
+                },
+                {
+                    "level": 2,
+                    "title": "Jest"
+                },
+                {
+                    "level": 2,
+                    "title": "Cypress"
+                },
+                {
                     "level": 2,
                     "title": "d3.js"
                 },
                 {
                     "level": 1,
                     "title": "Socket.io"
+                },
+                {
+                    "level": 1,
+                    "title": "RxJS"
                 }
             ]
         },
@@ -122,7 +141,7 @@
             "title": "Outils",
             "skills": [
                 {
-                    "level": 4,
+                    "level": 5,
                     "title": "Git"
                 },
                 {
@@ -140,7 +159,7 @@
             "skills": [
                 {
                     "level": 5,
-                    "title": "Tests automatises"
+                    "title": "Tests automatisés et intégration continue"
                 }
             ]
         }

@@ -8,9 +8,10 @@
             "location": "Remote - France",
             "start": "Jan 21",
             "description": [
-                "Worked with the onboarding team, responsible of maintaining the complex account creation form of Qonto. Played a key role in many compliance subjects such as enabling company creation for the German market and KYC (Know your customer) Validation",
-                "Participated in several non feature subjects such as accessibility and performance improvement",
-                "Migrated multiple projects to newer deployment processes (in pair with the SRE team)"
+                "Part of the onboarding team, responsible for maintaining Qonto's complex account creation form. Played a key role in various compliance matters, including facilitating company creation for the German market and ensuring KYC (Know Your Customer) validation",
+                "Contributed to various non-functional aspects, including accessibility enhancements and performance optimization",
+                "Migrated multiple projects to newer deployment processes in collaboration with the SRE team",
+                "Worked on the writing of an RFC about data fetching and storing methodologies in preparation for the React migration"
             ]
         },
         {
@@ -20,9 +21,9 @@
             "start": "Dec 19",
             "stop": "Dec 20",
             "description": [
-                "Responsible of maintaining Partner Dashboard, Visual Meta's b2b reporting tool, which aim is to provide statistics and reports to ladenzeile.de business customers",
-                "Charged of integrating UI/UX design according to given mockups in order to improve Partner Dashboard's ease of use and efficiency",
-                "Maintained and monitored jenkins tasks for the team"
+                "Responsible for maintaining the Partner Dashboard, Visual Meta's B2B reporting tool designed to provide statistics and reports to ladenzeile.de business customers",
+                "Tasked with integrating UI/UX designs based on mockups to enhance the ease of use and efficiency of the Partner Dashboard",
+                "Oversaw the maintenance and monitoring of Jenkins tasks for the team"
             ]
         },
         {
@@ -32,22 +33,22 @@
             "start": "Jan 18",
             "stop": "Nov 19",
             "description": [
-                "Worked on the front and back end of Comscope, a system which automatically translates audio and video recordings of a one on one interaction into quantitative variables",
-                "Charged of integrating UI/UX design for modernization of the Comscope, e.g. recording dashboard",
+                "Developed front-end and back-end components of Comscope, a system that automatically translates audio and video recordings of one-on-one interactions into quantitative data",
+                "Responsible for integrating UI/UX designs to modernize Comscope, including the recording dashboard",
                 "Consolidated continuous integration",
-                "Worked on semantic detection in the Comscope"
+                "Enhanced the system's semantic detection capabilities"
             ]
         },
         {
             "name": "Apitic",
-            "role": "Intern then Developer",
+            "role": "Developer",
             "location": "Lannion - France",
             "start": "Apr 16",
             "stop": "Jan 18",
             "description": [
-                "Improved and maintained Apitic's software suite which is composed of an online cash register and management solutions for shops",
-                "Designed and implemented new features across back end, web front end including user interfaces and APIs",
-                "Lightened up technical debt: rewrote and refreshed modules to ease further improvement"
+                "Enhanced and maintained Apitic's software suite, comprising an online cash register and management solutions for retailers",
+                "Designed and implemented new features across the back end and front end, including user interfaces and APIs",
+                "Reduced technical debt by rewriting and updating modules to streamline future developments"
             ]
         }
     ],
@@ -75,6 +76,14 @@
                 {
                     "level": 3,
                     "title": "TypeScript"
+                },
+                {
+                    "level": 4,
+                    "title": "HTML5"
+                },
+                {
+                    "level": 4,
+                    "title": "CSS3"
                 },
                 {
                     "level": 2,
@@ -112,11 +121,19 @@
                 },
                 {
                     "level": 2,
+                    "title": "Cypress"
+                },
+                {
+                    "level": 2,
                     "title": "d3.js"
                 },
                 {
                     "level": 1,
                     "title": "Socket.io"
+                },
+                {
+                    "level": 1,
+                    "title": "RxJS"
                 }
             ]
         },
@@ -142,7 +159,7 @@
             "skills": [
                 {
                     "level": 5,
-                    "title": "Automated testing"
+                    "title": "Automated testing and continuous integration"
                 }
             ]
         }
